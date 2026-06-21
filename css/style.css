@@ -1,0 +1,485 @@
+/* ==========================================================================
+   RESET GENERAL Y BASE EDITORIAL
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    font-family: 'Abhaya Libre', serif;
+    color: #000000;
+    display: flex;
+    justify-content: center;
+}
+
+/* Contenedor principal que emula las proporciones de Figma */
+.home-container {
+    width: 100%;
+    max-width: 1920px;
+    margin: 0 auto;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* ==========================================================================
+   BLOQUE CABECERA (IMAGEN HTML + TEXTO ABSOLUTO SUPERPUESTO)
+   ========================================================================== */
+.hero-header {
+    width: 100%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    overflow: hidden;
+    background-color: #1a1a1a; /* Fondo gris oscuro de seguridad */
+}
+
+/* Forzamos que la imagen ocupe todo el ancho y mantenga proporción */
+.hero-bg-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+/* El título se posiciona de forma absoluta encima de la imagen */
+.main-title {
+    position: absolute;
+    top: 140px; /* Distancia desde la parte superior */
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    font-size: 170px;
+    font-weight: 700;
+    color: #FFF200; /* Amarillo de tu Figma */
+    text-align: center;
+    letter-spacing: 0em;
+    line-height: 1;
+    text-transform: uppercase;
+    z-index: 2; /* Asegura que se sitúe por encima de la foto */
+}
+
+/* ==========================================================================
+   SECCIÓN DE CONTENIDO EDITORIAL
+   ========================================================================== */
+.content-section {
+    width: 100%;
+    max-width: 1628px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 90px 20px 100px 20px;
+}
+
+.description-text {
+    width: 100%;
+    font-size: 52px;
+    font-weight: 400;
+    line-height: 1.45;
+    text-align: center;
+    color: #000000;
+    margin-bottom: 95px;
+}
+
+.description-text p {
+    margin-bottom: 40px;
+}
+
+.description-text p:last-child {
+    margin-bottom: 0;
+}
+
+/* ==========================================================================
+   BOTÓN INTERACTIVO GEOMÉTRICO (CLICK AQUÍ)
+   ========================================================================== */
+.cta-button {
+    display: inline-block;
+    width: 776px;
+    height: 151px;
+    background-color: #FFF200;
+    color: #000000;
+    font-size: 128px;
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+    line-height: 142px;
+    text-transform: uppercase;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+    border: none;
+}
+
+/* Comportamientos interactivos (Hover y Active) */
+.cta-button:hover {
+    background-color: #000000;
+    color: #FFF200;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.cta-button:active {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* ==========================================================================
+   PIE DE PÁGINA / RECUADRO DE CRÉDITOS
+   ========================================================================== */
+.footer-credits {
+    width: 100%;
+    max-width: 1328px;
+    padding: 20px 20px 60px 20px;
+    text-align: left;
+    margin-right: auto;
+}
+
+.footer-credits p {
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #000000;
+    opacity: 0.8;
+}   
+
+
+
+/* ==========================================================================
+   RESET GENERAL Y TIPOGRAFÍA EDITORIAL
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    font-family: 'Abhaya Libre', serif;
+    color: #000000;
+    overflow-x: hidden;
+}
+
+/* ==========================================================================
+   NUEVA BARRA SUPERIOR (Métrica exacta de Figma: Alto 143px)
+   ========================================================================== */
+.top-banner {
+    width: 100%;
+    height: 143px;
+    background-color: #FFF200; /* Amarillo puro corporativo */
+    display: flex;
+    align-items: center;
+    padding-left: 45px; /* Alineado armónicamente con el bloque lateral */
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.top-banner h1 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #000000;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+}
+
+
+
+
+/* ==========================================================================
+   ESTILOS EXCLUSIVOS PARA LA PÁGINA DE LISTA (plazas.html)
+   ========================================================================== */
+
+/* Contenedor dividido en dos columnas principales */
+.catalog-layout {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+    background-color: #ffffff;
+}
+
+/* Barra lateral estricta según Figma */
+.sidebar-container {
+    width: 320px;
+    background-color: #FFF200; /* Amarillo puro de tu paleta */
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+/* Título superior de la barra lateral */
+.sidebar-logo {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #000000;
+    margin-bottom: 50px;
+    letter-spacing: -0.01em;
+}
+
+/* Enlaces principales del menú */
+.sidebar-navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.main-nav-link {
+    font-size: 24px;
+    font-weight: 700;
+    color: #000000;
+    text-decoration: none;
+    text-transform: uppercase;
+    display: block;
+}
+
+.main-nav-link:hover {
+    text-decoration: underline;
+}
+
+/* Grupo de submenú bajo "EXPLORAR" */
+.nav-group {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.sub-nav-list {
+    list-style-type: disc;
+    padding-left: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sub-nav-list li {
+    font-size: 20px;
+    font-weight: 400;
+    color: #000000;
+    cursor: pointer;
+}
+
+.sub-nav-list li:hover {
+    font-weight: 700;
+}
+
+/* Área derecha del catálogo */
+.main-catalog-content {
+    flex-grow: 1;
+    padding: 60px 80px;
+    overflow-y: auto;
+}
+
+/* Rejilla de 2 columnas proporcionales */
+.grid-provincias {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 60px;
+    row-gap: 45px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Bloques individuales de cada provincia */
+.provincia-item {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Tipografía de los títulos de las provincias */
+.provincia-title {
+    font-size: 26px;
+    font-weight: 600;
+    color: #000000;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+}
+
+/* Contenedor de la imagen apaisada */
+.provincia-image-box {
+    width: 100%;
+    height: 180px; /* Proporción panorámica exacta de tu diseño */
+    background-color: #e5e5e5; /* Fondo gris grisáceo por si falta la imagen */
+    overflow: hidden;
+}
+
+.provincia-image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+/* ==========================================================================
+   ESTILO PARA LOS ENLACES DE LAS CIUDADES (NEGRO ESTÁTICO)
+   ========================================================================= */
+.provincia-name a.link-detalle {
+    color: #000000;         /* Negro absoluto de Figma */
+    text-decoration: none;  /* Sin subrayado */
+    transition: none;       /* Sin transiciones de color */
+}
+
+.provincia-name a.link-detalle:hover {
+    color: #000000;         /* Se mantiene negro puro al pasar el ratón */
+    cursor: pointer;        /* Sale el puntero de mano interactivo */
+}
+
+
+
+
+
+
+/* ==========================================================================
+   ESTRUCTURA DE GRID CLONADA DE FIGMA (SÓLO PARA DETALLE)
+   ========================================================================== */
+
+/* Reseteo base para asegurar que encaje en el lienzo de 1920px */
+.diseno-figma-detalle {
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    font-family: 'Abhaya Libre', serif;
+}
+
+/* Rejilla estructural de Figma */
+.diseno-figma-detalle .grid-container {
+    display: grid;
+    grid-template-columns: 450px 1fr; /* Columna izquierda fija de 450px */
+    grid-template-rows: 143px 1fr;    /* Fila superior fija de 143px */
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* Cabecera que ocupa las dos columnas superiores */
+.diseno-figma-detalle .main-header {
+    grid-column: 1 / span 2;
+    grid-row: 1;
+    background-color: #FFF200; /* Amarillo puro Figma */
+    display: flex;
+    align-items: center;
+    padding-left: 50px;
+    width: 100%;
+}
+
+.diseno-figma-detalle .header-title {
+    font-size: 38px;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    color: #000000;
+}
+
+/* Barra lateral izquierda */
+.diseno-figma-detalle .left-sidebar {
+    grid-column: 1;
+    grid-row: 2;
+    background-color: rgba(255, 242, 0, 0.46); /* Amarillo al 46% de opacidad */
+    padding: 50px 40px;
+}
+
+.diseno-figma-detalle .sidebar-content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.diseno-figma-detalle .section-title {
+    font-size: 24px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+}
+
+.diseno-figma-detalle .link-home {
+    color: #000000;
+    text-decoration: none;
+}
+
+.diseno-figma-detalle .options-list {
+    list-style-type: none;
+    padding-left: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.diseno-figma-detalle .options-list li {
+    font-size: 20px;
+    font-weight: 400;
+    position: relative;
+}
+
+.diseno-figma-detalle .options-list li::before {
+    content: "•";
+    position: absolute;
+    left: -15px;
+}
+
+/* Columna de Contenido Derecho */
+.diseno-figma-detalle .content-detail {
+    grid-column: 2;
+    grid-row: 2;
+    padding: 60px 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    max-width: 950px; /* Equilibrio visual del área de lectura */
+}
+
+/* Cabecera interna del detalle */
+.diseno-figma-detalle .detail-header {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.diseno-figma-detalle .detail-city {
+    font-size: 72px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 0.95;
+    color: #000000;
+}
+
+.diseno-figma-detalle .detail-subtitle {
+    font-size: 22px;
+    font-weight: 400;
+    letter-spacing: 0.02em;
+    color: #000000;
+}
+
+/* Bloque fotográfico apaisado */
+.diseno-figma-detalle .main-photo-wrapper {
+    width: 100%;
+}
+
+.diseno-figma-detalle .main-photo-wrapper img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Fila inferior partida en 2 columnas (Mapa + Texto) */
+.diseno-figma-detalle .detail-footer-block {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.diseno-figma-detalle .map-wrapper img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.diseno-figma-detalle .description-block p {
+    font-size: 19px;
+    font-weight: 400;
+    line-height: 1.45;
+    color: #000000;
+    text-align: left;
+}
